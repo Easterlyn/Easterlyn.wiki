@@ -1,1 +1,1 @@
-[[Home|Home]] - [[About|About]] - [[Rules|Rules]]
+[[Home]] - [[About]] - [[Rules]]
