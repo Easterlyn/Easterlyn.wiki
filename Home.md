@@ -7,6 +7,7 @@ Welcome to Sblock! Our goal is to replicate a Sburb session in Minecraft with no
 [[Sleeping|Sleep]]  
 [[Protection]]  
 [[General/Other|General-Help]]  
+[[FAQ|]]  
 
 ## Help Us!
 [[Ingame|Rules]]  
