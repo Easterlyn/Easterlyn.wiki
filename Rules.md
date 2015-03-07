@@ -22,6 +22,9 @@ We know you're not from Planet Minecraft. No, you can't have op.
 You also can't have free stuff, and no, you can't loot or grief.  
 If it's creative you're after, visit the dream planets.
 
-## No RP in region channels.
+## No RP in the main channels.
 We have nick and RP channels for a reason. Ask people to join you (Remember, no means no!) and go to town.  
-Personal quirks are prohibited as well, not just canon.  
+Personal quirks are prohibited as well, not just canon. 
+
+## Nothing  overly obscene in the main channels.
+While we aren't overly fussed about language, we do have very young people present quite often. Keep it on the down low or keep it to yourself.
