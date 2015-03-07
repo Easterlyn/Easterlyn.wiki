@@ -15,6 +15,7 @@ Be mature. If something upsets you, ignore it (/sc suppress is there for a reaso
 * No means no. If someone says no, don't keep asking.
 * If someone asks you to stop something, you stop.
 * Pay attention to moderators and admins.
+* Do not spam chat. If you have something to say, express yourself in one sentence.
 
 ## Do not ask stupid questions.
 We know you're not from Planet Minecraft. No, you can't have op.  
