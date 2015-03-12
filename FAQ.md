@@ -14,7 +14,7 @@ The server is largely survival. You can hop in a bed and sleep to your dream pla
 Too many to list here, but we'll do our best.
 
 1. Sleeping: sleep to your dream planet or shift-right-click your bed to vote for day
-2. Chat: Create your own channels! Talk to other channels with @<channel>! Many more features! Check /sc for a command list.
+2. Chat: Create your own channels! Talk to other channels with @<channel>! Many more features! Check /chat for a command list.
 3. Find like-minded players! Check other players' classpects with /profile <player>
 4. A guild for every aspect! Our architectural genius [[TheStaticNoise|]] is building beautiful structures to house players, though we don't want people moving in until they're complete. Until then, feel free to explore them!
 5. Want to explore? No problem! Just /spectate to enter (or exit) spectator mode. Be warned, you'll have no effect on the physical world - not even your own body!
